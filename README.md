@@ -36,7 +36,7 @@ start with Wodby CI build configuration:
 
 | Component / service | Default configuration |
 | --- | --- |
-| Laravel Rust<br>`rust` | required; enabled by default; derivatives: `queue`, `scheduler`; links: `db` → `postgres`, `redis` → `valkey`, `otel` → `otel-collector` |
+| Laravel Rust<br>`rust` | required; enabled by default; links: `db` → `postgres`, `redis` → `valkey`, `otel` → `otel-collector` |
 | PostgreSQL<br>`postgres` | optional; enabled by default; volumes: `data` 10 GB |
 | Valkey<br>`valkey` | optional; disabled by default |
 | Cloud PostgreSQL<br>`cloud-postgres` | optional; disabled by default |
